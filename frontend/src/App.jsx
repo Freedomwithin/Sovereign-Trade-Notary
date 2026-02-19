@@ -4,6 +4,7 @@ import Navbar from './components/Navbar.jsx';
 import RiskDetail from './components/RiskDetail.jsx';
 import { useIntegrity } from './hooks/useIntegrity';
 import { getStatusDisplay } from './utils/statusDisplay';
+import AnalyticsDashboard from './components/AnalyticsDashboard';
 import './App.css';
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://trustchain-2-backend.vercel.app';
@@ -86,6 +87,7 @@ function App() {
       <div className="hero-content">
         <h1>🚀 TrustChain - Live Solana Pools</h1>
         <WalletIntegrity />
+        <AnalyticsDashboard />
         <div className="pool-grid">
           {pools.map(pool => (
             <div key={pool.id} className="pool-card">
