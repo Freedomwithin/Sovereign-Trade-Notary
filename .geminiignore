@@ -1,0 +1,33 @@
+# Stop the CLI from indexing these to save 8GB RAM
+venv/
+.venv/
+node_modules/
+.git/
+
+# Stop the CLI from reading giant datasets (saves tokens)
+*.csv
+*.log
+*.sqlite
+*.json
+
+# Build files
+__pycache__/
+*.pyc
+build/
+dist/
+
+# Security: Ignore environment variables
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+frontend/build/
+backend/dist/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Large dependency folders
+node_modules/
